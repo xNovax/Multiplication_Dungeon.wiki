@@ -5,3 +5,4 @@
 - Down Arrow Key = Move Character Down
 
 <b>Mouse/Touch Controls</b>
+- Touch the screen in the location you want to move to.
