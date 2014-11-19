@@ -1,4 +1,4 @@
-Keyboard Controls
+<b>Keyboard Controls</b>
 - Left Arrow Key = Move Character Left
 - Right Arrow Key = Move Character Right
 - Up Arrow Key = Move Character Up
