@@ -3,3 +3,5 @@ Keyboard Controls
 - Right Arrow Key = Move Character Right
 - Up Arrow Key = Move Character Up
 - Down Arrow Key = Move Character Down
+
+<b>Mouse/Touch Controls</b>
