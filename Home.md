@@ -1,7 +1,7 @@
 Welcome to The_School_Project Information Wiki!
 
 - [Controls](https://github.com/xNovax/The_School_Project/wiki/Controls)
-- [Settings](https://github.com/xNovax/The_School_Project/wiki/Settigns_Menu)
+- [Settings](https://github.com/xNovax/Multiplication_Dungeon/wiki/Settings-Menu)
 
 Multiplication Dungeon
 User Manual
@@ -104,7 +104,6 @@ Saving Game
 
 
 To save the current game, enter the pause menu by pressing ESC in game, then click on save state.
-
 
 
 
