@@ -102,9 +102,8 @@ Page 5.
 Saving Game
 
 
-To save the game, click the file menu, in the top left corner of the screen.
-    
-            2. Then click on the save button.
+To save the current game, enter the pause menu by pressing ESC in game, then click on save state.
+
 
 
 
