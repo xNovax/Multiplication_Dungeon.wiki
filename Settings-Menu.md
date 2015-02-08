@@ -1,0 +1,1 @@
+The settings menu can be accessed from the game's start screen, by clicking the gear icon. Various options are available to the user: player model (male/female), level size, and the help page (here).
