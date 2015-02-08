@@ -1,6 +1,7 @@
 Welcome to The_School_Project Information Wiki!
 
 - [Controls](https://github.com/xNovax/The_School_Project/wiki/Controls)
+- [Settings]- [Controls](https://github.com/xNovax/The_School_Project/wiki/Settigns_Menu)
 
 Multiplication Dungeon
 User Manual
